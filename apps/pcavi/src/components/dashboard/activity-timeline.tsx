@@ -4,7 +4,7 @@
  * ActivityTimeline — Timeline d'activité récente enrichie
  */
 
-import { FileText, CheckCircle, XCircle, Clock, Edit, Send, ArrowRight } from 'lucide-react';
+import { FileText, CheckCircle, XCircle, Edit, Send, ArrowRight } from 'lucide-react';
 import { cn } from '@avi/ui';
 import Link from 'next/link';
 

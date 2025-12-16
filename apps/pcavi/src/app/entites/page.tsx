@@ -7,11 +7,11 @@
  */
 
 import { useState, useMemo } from 'react';
-import { useRouter } from 'next/navigation';
-import { 
-  Building2, 
-  Plus, 
-  Search, 
+// import { useRouter } from 'next/navigation';
+import {
+  Building2,
+  Plus,
+  Search,
   ChevronRight,
   ChevronDown,
   Users,
@@ -27,7 +27,6 @@ import {
   Check,
   AlertCircle,
   ChevronUp,
-  User,
 } from 'lucide-react';
 import { MainLayout } from '@/components/layout';
 import { cn } from '@avi/ui';
@@ -566,7 +565,7 @@ const initialFormState: NewEntityForm = {
 };
 
 export default function EntitesPage() {
-  const router = useRouter();
+  // const _router = useRouter();
   const { showToast } = useToast();
   const [searchQuery, setSearchQuery] = useState('');
   const [isCompact, setIsCompact] = useState(false);
@@ -663,7 +662,10 @@ export default function EntitesPage() {
     setIsSubmitting(true);
     await new Promise(resolve => setTimeout(resolve, 1000));
     
-    const responsable = mockUsers.find(u => u.id === formData.responsableId);
+    // Responsable sélectionné (placeholder pour future logique)
+    mockUsers.find(u => u.id === formData.responsableId);
+    // Responsable sélectionné (placeholder pour future logique)
+    mockUsers.find(u => u.id === formData.responsableId);
     showToast(`Entité "${formData.name}" créée avec succès`, 'success');
     setShowCreateModal(false);
     setFormData(initialFormState);

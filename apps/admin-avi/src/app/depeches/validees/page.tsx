@@ -23,14 +23,11 @@ import {
   MoreVertical,
   Clock,
   Building2,
-  Tag,
   Archive,
   X,
   ChevronLeft,
   ChevronRight,
-  ArrowUpDown,
   FileText,
-  Minus,
   Download,
   RefreshCw,
 } from 'lucide-react';
@@ -85,15 +82,15 @@ export default function DepechesValideesPage() {
 
   // Pagination & sorting
   const [currentPage, setCurrentPage] = useState(1);
-  const [sortBy, setSortBy] = useState<'date' | 'titre' | 'entite'>('date');
-  const [sortOrder, setSortOrder] = useState<'asc' | 'desc'>('desc');
+  const [sortBy, _setSortBy] = useState<'date' | 'titre' | 'entite'>('date');
+  const [sortOrder, _setSortOrder] = useState<'asc' | 'desc'>('desc');
 
   // Menu state
   const [openMenu, setOpenMenu] = useState<number | null>(null);
 
   // Filtered and sorted depeches
   const filteredDepeches = useMemo(() => {
-    let result = mockDepeches.filter(d => {
+    const result = mockDepeches.filter(d => {
       const matchesSearch =
         d.titre.toLowerCase().includes(searchQuery.toLowerCase()) ||
         d.entite.toLowerCase().includes(searchQuery.toLowerCase());

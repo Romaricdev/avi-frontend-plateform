@@ -4,7 +4,6 @@
  * DepechesTable — Tableau de dépêches enrichi avec navigation et actions
  */
 
-import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Eye, Edit, Trash2, MoreHorizontal, CheckCircle, Clock, FileText, XCircle, Archive } from 'lucide-react';
 import { cn } from '@avi/ui';

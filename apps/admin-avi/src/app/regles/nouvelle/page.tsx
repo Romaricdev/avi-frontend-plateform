@@ -13,10 +13,8 @@ import { MainLayout } from '@/components/layout';
 import { useToast } from '@/components/ui';
 import {
   ArrowLeft,
-  ArrowRight,
   Check,
   Info,
-  Workflow,
   Settings,
   Filter,
   Zap,
@@ -33,8 +31,6 @@ import {
   Image as ImageIcon,
   Search as SearchIcon,
   FileText,
-  AlertCircle,
-  ChevronDown,
   Play,
   Pause,
   ToggleLeft,

@@ -8,7 +8,7 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Eye, EyeOff, Lock, Mail, AlertCircle, Globe, CheckCircle } from 'lucide-react';
+import { Eye, EyeOff, Lock, Mail, AlertCircle, Globe } from 'lucide-react';
 import { cn } from '@avi/ui';
 import Image from 'next/image';
 

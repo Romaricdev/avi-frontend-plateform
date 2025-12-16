@@ -67,12 +67,12 @@ export default function DepechesPublieesPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [openMenu, setOpenMenu] = useState<number | null>(null);
 
-  const handleUnpublish = (id: number) => {
+  const handleUnpublish = (_id: number) => {
     showToast('Dépublication', 'warning', 'La dépêche a été retirée du portail public');
     setOpenMenu(null);
   };
 
-  const handleArchive = (id: number) => {
+  const handleArchive = (_id: number) => {
     showToast('Archivage', 'info', 'La dépêche a été archivée');
     setOpenMenu(null);
   };

@@ -3,7 +3,7 @@
  * Étend la configuration de base avec les règles spécifiques backend
  */
 module.exports = {
-  extends: ['./base.js'],
+  extends: [require.resolve('./base.js')],
   env: {
     node: true,
     jest: true,

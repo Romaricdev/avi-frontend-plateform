@@ -1,5 +1,5 @@
 {
-  "extends": "@avi/config/typescript/nestjs.json",
+  "extends": "../packages/config/typescript/nestjs.json",
   "compilerOptions": {
     "baseUrl": "./",
     "outDir": "./dist",

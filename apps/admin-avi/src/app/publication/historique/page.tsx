@@ -231,7 +231,7 @@ export default function HistoriquePublicationsPage() {
 
   // Filtered data
   const filteredPublications = useMemo(() => {
-    let result = mockPublications.filter(p => {
+    const result = mockPublications.filter(p => {
       const matchesSearch = p.id.toLowerCase().includes(searchQuery.toLowerCase()) ||
                             p.publieePar.toLowerCase().includes(searchQuery.toLowerCase()) ||
                             p.depeches.some(d => d.titre.toLowerCase().includes(searchQuery.toLowerCase()));

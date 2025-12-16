@@ -237,7 +237,7 @@ export default function DepechesArchiveesPage() {
 
   // Filtered data
   const filteredDepeches = useMemo(() => {
-    let result = mockArchivees.filter(d => {
+    const result = mockArchivees.filter(d => {
       const matchesSearch = d.titre.toLowerCase().includes(searchQuery.toLowerCase()) ||
                             d.entite.toLowerCase().includes(searchQuery.toLowerCase());
       const matchesThematique = filterThematique === 'Toutes' || d.thematique === filterThematique;

@@ -10,7 +10,7 @@
 import { useState, useEffect } from 'react';
 import { MainLayout } from '@/components/layout';
 import { useToast } from '@/components/ui';
-import { Search, CreditCard, Shield, Save, AlertTriangle, Info, Globe, Eye, EyeOff, X, ChevronRight, ToggleLeft, ToggleRight, Menu, ExternalLink, Key } from 'lucide-react';
+import { Search, CreditCard, Shield, Save, AlertTriangle, X, ChevronRight, ToggleLeft, ToggleRight, Menu, ExternalLink, Key } from 'lucide-react';
 import { cn } from '@avi/ui';
 
 type SectionId = 'seo' | 'abonnements' | 'acces';

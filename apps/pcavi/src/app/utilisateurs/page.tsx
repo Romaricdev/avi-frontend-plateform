@@ -19,13 +19,10 @@ import {
   Edit,
   Trash2,
   Eye,
-  UserCheck,
-  UserX,
   ShieldCheck,
   Crown,
   Maximize2,
   Minimize2,
-  FolderTree,
   UserPlus,
 } from 'lucide-react';
 import { MainLayout } from '@/components/layout';
@@ -620,9 +617,9 @@ export default function UtilisateursPage() {
   }>({ isOpen: false, type: 'activate', user: null });
   const [isProcessing, setIsProcessing] = useState(false);
 
-  const handleUserAction = (type: 'activate' | 'deactivate' | 'delete', user: User) => {
-    setActionModal({ isOpen: true, type, user });
-  };
+  // const handleUserAction = (type: 'activate' | 'deactivate' | 'delete', user: User) => {
+  //   setActionModal({ isOpen: true, type, user });
+  // };
 
   const confirmAction = async () => {
     if (!actionModal.user) return;

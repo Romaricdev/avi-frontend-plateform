@@ -16,7 +16,6 @@ import {
   Smile,
   Plus,
   Users,
-  PhoneCall,
   Check,
   CheckCheck,
   Image as ImageIcon,

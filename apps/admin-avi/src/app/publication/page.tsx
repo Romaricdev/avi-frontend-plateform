@@ -132,7 +132,7 @@ export default function PublicationPage() {
 
   // Filtered depeches
   const filteredDepeches = useMemo(() => {
-    let result = mockDepeches.filter(d => {
+    const result = mockDepeches.filter(d => {
       const matchesSearch = d.titre.toLowerCase().includes(searchQuery.toLowerCase()) ||
                             d.resume.toLowerCase().includes(searchQuery.toLowerCase());
       const matchesThematique = filterThematique === 'Toutes' || d.thematique === filterThematique;

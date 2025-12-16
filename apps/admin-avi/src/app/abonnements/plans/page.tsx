@@ -8,7 +8,7 @@
 import { useState } from 'react';
 import { MainLayout } from '@/components/layout';
 import { useToast } from '@/components/ui';
-import { CreditCard, Plus, Edit3, Trash2, Users, DollarSign, Clock, Check, ToggleLeft, ToggleRight, X } from 'lucide-react';
+import { CreditCard, Plus, Edit3, Trash2, Users, DollarSign, Check, ToggleLeft, ToggleRight } from 'lucide-react';
 import { cn } from '@avi/ui';
 
 interface Plan {

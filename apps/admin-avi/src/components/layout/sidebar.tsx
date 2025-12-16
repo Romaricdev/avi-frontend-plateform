@@ -275,7 +275,7 @@ export function Sidebar({ isCollapsed, isMobileOpen, onToggle, onCloseMobile }: 
                             'md:hidden',
                             !isCollapsed && 'xl:block',
                           )}>
-                            {item.subItems.map((subItem) => {
+                            {(item.subItems ?? []).map((subItem) => {
                               const SubIcon = subItem.icon;
                               const isSubActive = pathname === subItem.href;
                               

@@ -4,7 +4,7 @@
  * BlockEditor — Éditeur en blocs style Notion
  */
 
-import { useState, useRef, useEffect, useCallback } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { 
   GripVertical, 
   Plus, 
@@ -148,10 +148,10 @@ export function BlockEditor({ blocks, onChange }: BlockEditorProps) {
     setShowBlockMenu(null);
   };
 
-  const changeBlockType = (id: string, newType: BlockType) => {
-    onChange(blocks.map(b => b.id === id ? { ...b, type: newType } : b));
-    setShowBlockMenu(null);
-  };
+  // const changeBlockType = (id: string, newType: BlockType) => {
+  //   onChange(blocks.map(b => b.id === id ? { ...b, type: newType } : b));
+  //   setShowBlockMenu(null);
+  // };
 
   const renderBlockContent = (block: Block) => {
     switch (block.type) {

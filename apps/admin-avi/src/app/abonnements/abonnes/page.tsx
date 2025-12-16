@@ -8,7 +8,7 @@
 import { useState } from 'react';
 import { MainLayout } from '@/components/layout';
 import { useToast } from '@/components/ui';
-import { Users, Search, Filter, Eye, MoreHorizontal, CheckCircle, XCircle, Clock, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Search, Eye, CheckCircle, XCircle, Clock, } from 'lucide-react';
 import { cn } from '@avi/ui';
 
 interface Subscriber {

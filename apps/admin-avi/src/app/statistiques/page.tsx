@@ -15,12 +15,8 @@ import {
   Eye,
   Users,
   Globe,
-  Calendar,
   Download,
-  Filter,
-  ChevronDown,
   ArrowUpRight,
-  FileText,
 } from 'lucide-react';
 import { cn } from '@avi/ui';
 

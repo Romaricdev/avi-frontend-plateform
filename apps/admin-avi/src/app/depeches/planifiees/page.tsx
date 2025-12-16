@@ -13,7 +13,6 @@ import { useToast } from '@/components/ui';
 import {
   Search,
   Calendar,
-  Clock,
   Eye,
   MoreHorizontal,
   Building2,
@@ -224,7 +223,7 @@ export default function DepechesPlanifieesPage() {
   };
 
   // Actions
-  const handleEdit = (id: number) => {
+  const handleEdit = (_id: number) => {
     showToast('Modification', 'info', 'Ouverture du planificateur...');
     setOpenMenu(null);
   };

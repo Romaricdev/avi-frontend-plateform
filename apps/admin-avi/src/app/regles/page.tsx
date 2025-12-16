@@ -7,7 +7,7 @@
  */
 
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
+// import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { MainLayout } from '@/components/layout';
 import { useToast } from '@/components/ui';
@@ -22,22 +22,16 @@ import {
   Folder,
   Tag,
   Building2,
-  ArrowRight,
   Clock,
   Zap,
   Users,
-  AlertCircle,
   Info,
   ChevronRight,
   Search,
-  Filter,
   MoreHorizontal,
   Play,
   Pause,
   FileText,
-  Crown,
-  Eye,
-  RefreshCw,
 } from 'lucide-react';
 import { cn } from '@avi/ui';
 
@@ -256,7 +250,7 @@ const buildReadableSummary = (rule: Rule): string => {
 };
 
 export default function ReglesPage() {
-  const router = useRouter();
+  // const router = useRouter();
   const { showToast } = useToast();
   const [rules, setRules] = useState(mockRules);
   const [searchQuery, setSearchQuery] = useState('');

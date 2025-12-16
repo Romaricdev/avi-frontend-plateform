@@ -20,7 +20,6 @@ import {
   Check,
   AlertTriangle,
   Eye,
-  ChevronDown,
   Trash2,
   Info,
   Type,
@@ -69,21 +68,21 @@ interface Categorie {
   colorOverride?: string;
 }
 
-interface CoverConfig {
-  thematiqueId: number;
-  thematiqueName: string;
-  backgroundColor: string;
-  gradientStyle: 'solid' | 'gradient-light' | 'gradient-dark';
-  fontFamily: 'serif' | 'sans-serif' | 'mono';
-  fontWeight: 'normal' | 'medium' | 'bold';
-  textColor: string;
-  categoriesOverrides: {
-    categorieId: number;
-    categorieName: string;
-    backgroundColor?: string;
-    textColor?: string;
-  }[];
-}
+// interface CoverConfig {
+//   thematiqueId: number;
+//   thematiqueName: string;
+//   backgroundColor: string;
+//   gradientStyle: 'solid' | 'gradient-light' | 'gradient-dark';
+//   fontFamily: 'serif' | 'sans-serif' | 'mono';
+//   fontWeight: 'normal' | 'medium' | 'bold';
+//   textColor: string;
+//   categoriesOverrides: {
+//     categorieId: number;
+//     categorieName: string;
+//     backgroundColor?: string;
+//     textColor?: string;
+//   }[];
+// }
 
 // Données mock
 const mockThematiques: Thematique[] = [
@@ -118,11 +117,16 @@ function ThematiquesTab() {
   const [deletingId, setDeletingId] = useState<number | null>(null);
   const [isSaving, setIsSaving] = useState(false);
 
-  const [formData, setFormData] = useState({
+  const [formData, setFormData] = useState<{
+    name: string;
+    description: string;
+    color: string;
+    gradientStyle: Thematique['gradientStyle'];
+  }>({
     name: '',
     description: '',
     color: '#2273BB',
-    gradientStyle: 'solid' as const,
+    gradientStyle: 'solid',
   });
 
   const openCreateModal = () => {

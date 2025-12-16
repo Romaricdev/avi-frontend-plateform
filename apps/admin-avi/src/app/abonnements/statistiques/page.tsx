@@ -6,7 +6,7 @@
  */
 
 import { MainLayout } from '@/components/layout';
-import { TrendingUp, Users, DollarSign, Calendar, ArrowUp, ArrowDown, Download, RefreshCw } from 'lucide-react';
+import { TrendingUp, Users, DollarSign, ArrowUp, ArrowDown, Download, RefreshCw } from 'lucide-react';
 import { cn } from '@avi/ui';
 
 export default function StatistiquesAbonnementsPage() {

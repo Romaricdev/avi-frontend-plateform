@@ -18,7 +18,6 @@ import {
   Check,
   X,
   MessageSquare,
-  Filter,
   Search,
   User,
   Building2,

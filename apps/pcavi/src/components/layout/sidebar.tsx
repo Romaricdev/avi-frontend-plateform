@@ -26,8 +26,8 @@ import {
   X,
   LogOut,
   HelpCircle,
-  PanelLeftClose,
-  PanelLeft,
+  // PanelLeftClose,
+  // PanelLeft,
 } from 'lucide-react';
 import { useState } from 'react';
 import { cn } from '@avi/ui';

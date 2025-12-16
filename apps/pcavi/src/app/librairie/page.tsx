@@ -14,9 +14,7 @@ import {
   Eye, 
   Calendar,
   FileText,
-  Filter,
   X,
-  ChevronDown,
   Copy,
 } from 'lucide-react';
 import { MainLayout } from '@/components/layout';

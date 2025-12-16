@@ -15,24 +15,17 @@ import {
   GripVertical,
   Eye,
   EyeOff,
-  Edit3,
   Trash2,
   ChevronDown,
-  ChevronUp,
   Search,
   Calendar,
-  Clock,
-  Image as ImageIcon,
   LayoutGrid,
   List,
-  Users,
   CheckCircle,
   X,
   Save,
-  RefreshCw,
   Sparkles,
   Layers,
-  MoreHorizontal,
   ArrowUp,
   ArrowDown,
   ExternalLink,
@@ -129,7 +122,7 @@ const initialSections: Section[] = [
 ];
 
 const thematiques = ['Économie', 'Politique', 'Santé', 'Éducation', 'Sport', 'Culture', 'Environnement'];
-const categories = ['Communiqué officiel', 'Discours', 'Rapport', 'Note officielle', 'Annonce'];
+// const categories = ['Communiqué officiel', 'Discours', 'Rapport', 'Note officielle', 'Annonce'];
 const audiences = ['Public', 'Abonnés', 'Premium', 'VIP'];
 
 export default function MiseEnAvantPage() {

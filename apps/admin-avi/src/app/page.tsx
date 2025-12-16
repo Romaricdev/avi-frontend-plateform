@@ -20,7 +20,6 @@ import {
   Settings2,
   FileText,
   TrendingUp,
-  Eye,
 } from 'lucide-react';
 import { cn } from '@avi/ui';
 
